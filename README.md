@@ -1,207 +1,130 @@
-# 👋 Hey, I'm Sandy!
+<div align="center">
 
-### Builder Sandy · Software Developer · Product Builder
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · crazysandy1</sub></p>
+<h1>Sandeep Shivashettar</h1>
+<h2>AI &amp; Full-Stack Software Engineer</h2>
+<p>AI and Full-Stack Software Engineer who ships production systems end to end: an AWS Bedrock RAG healthcare assistant, a live payment-enabled learning platform, and an optimizer that cut planning time from 15 to 2 minutes. Builds decision-focused fintech ML (UPI fraud detection, credit-risk scorecards); creator of Revkit, an open-source binary-analysis platform. Core stack: Python, TypeScript, React, Node.js, Java, SQL, AWS.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Bengaluru, Karnataka, India</sub></p>
+<p><a href="https://github.com/crazysandy1">GitHub</a> &nbsp;·&nbsp; <a href="https://buildersandyy.tech/">Website</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/sandeepconnect">LinkedIn</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/109551815?u=9dadfe1b0144ac561303ead3bb165aa2374fa9d9&amp;v=4" width="180" alt="Sandeep Shivashettar GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-<img align="right" src="https://github.com/crazysandy1/crazysandy1/blob/d731a5c9728bb015b9a540a31c374ae008a767db/profile.png" width="175" alt="Builder Sandy" />
+<h2>What teams can evaluate quickly</h2>
 
-I’m **Sandeep JS, aka Builder Sandy** — an engineering student, developer, and entrepreneur who enjoys turning ideas into working software.
-
-I build across the stack, from web interfaces and backend APIs to database-driven applications and cloud deployments. I'm also exploring AI, machine learning, automation, and fintech, with a focus on understanding how technology can become useful products.
-
-I believe in learning by building, solving real problems, and getting better with every iteration. I'm interested in both the engineering behind a product and the thinking required to make it valuable.
-
-- 💻 Building web applications, backend services, and developer tools
-- 🤖 Exploring AI/ML, data analytics, and automation
-- ☁️ Learning cloud infrastructure, deployment, and DevOps
-- 🚀 Building products and experimenting with startup ideas
-- 📈 Interested in fintech, software engineering, and entrepreneurship
-- 🤝 Open to interesting projects, collaborations, and engineering opportunities
-
-<p>
-  <a href="https://buildersandy.tech/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.buildersandyy.tech/resume.pdf"><img src="https://img.shields.io/badge/Resume-View%20%2F%20Download-2563EB?style=for-the-badge&logo=googledocs&logoColor=white" alt="View or download resume" /></a>
-  <a href="https://www.linkedin.com/in/sandeepconnect"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
-
----
-
-## ⚡ What I'm Building & Exploring
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>💻 Software Engineering</h3>
-      Developing web applications, APIs, database integrations, and practical software solutions.
-    </td>
-    <td width="50%">
-      <h3>🧠 AI & Data</h3>
-      Exploring machine learning, data analysis, intelligent applications, and automation.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>☁️ Cloud & Infrastructure</h3>
-      Learning deployment workflows, cloud services, CI/CD, and reliable application architecture.
-    </td>
-    <td width="50%">
-      <h3>🚀 Products & Fintech</h3>
-      Experimenting with product ideas, business workflows, and technology-driven solutions.
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>AI &amp; Full-Stack Software Engineer · UPI Fraud Detection – Cost-Aware Fraud Detection on Synthetic UPI Data · Credit Policy Lab – Credit Risk Modeling and Lending Policy Optimization · Skilvi – Learning Management Platform</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>20 repositories · 13 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>756 contributions · 105 active days</p></td>
+</tr>
 </table>
 
-## 🛠️ Tech Stack
+<p><sub>AI and Full-Stack Software Engineer who ships production systems end to end: an AWS Bedrock RAG healthcare assistant, a live payment-enabled learning platform, and an optimizer that cut planning time from 15 to 2 minutes. Builds decision-focused fintech ML (UPI fraud detection, credit-risk scorecards); creator of Revkit, an open-source binary-analysis platform. Core stack: Python, TypeScript, React, Node.js, Java, SQL, AWS.</sub></p>
 
-Technologies I've worked with or explored across projects and learning.
+<h2>Proof at a glance</h2>
 
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-</p>
-
-### Frontend & Backend
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-</p>
-
-### Databases & Data Science
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=black" alt="SciPy" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib" />
-</p>
-
-### Cloud, DevOps & Tools
-
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
-</p>
-
----
-
-## 🚀 Featured Work
-
-Here are some of the projects I've worked on across AI-powered applications, full-stack development, machine learning, and systems computing.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏦 <a href="https://github.com/crazysandy1/samsung-prism-banking">Samsung PRISM Banking</a></h3>
-      <p>An AI-assisted mobile banking prototype developed for the Samsung PRISM GenAI Hackathon 2025. The project explores multi-agent banking assistance, voice interactions, multilingual support, and behavioral-biometric authentication.</p>
-      <p><strong>Tech:</strong> Flutter, Dart, Gemini, Firebase</p>
-      <p><a href="https://github.com/crazysandy1/samsung-prism-banking">Repository</a> · <a href="https://drive.google.com/drive/folders/1MeBVhFFFMzZnZDY-X2JgWV7BSYOcYDeG?usp=drive_link">Demo</a> · <a href="https://drive.google.com/drive/folders/1m30x0BiPaqbwMMpShEZiptMdCdLyRC08?usp=drive_link">Presentation</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/crazysandy1/credential-kavach">Credential Kavach</a></h3>
-      <p>An academic credential verification prototype built for Smart India Hackathon 2025. It combines OCR-based document extraction, institutional verification workflows, audit logging, and IOTA blockchain anchoring to help detect document tampering.</p>
-      <p><strong>Tech:</strong> React, Flask, Django REST Framework, PaddleOCR, IOTA, Docker</p>
-      <p><a href="https://github.com/crazysandy1/credential-kavach">Explore repository</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌱 <a href="https://github.com/crazysandy1/organictrace-web">OrganicTrace</a></h3>
-      <p>A farm-to-table traceability platform designed to track product batches across the supply chain. It includes QR-based tracking, role-based dashboards, supply-chain event histories, and an optional blockchain layer for product-record integrity.</p>
-      <p><strong>Tech:</strong> React, Vite, Node.js, Express, PostgreSQL, Solidity, Polygon</p>
-      <p><a href="https://github.com/crazysandy1/organictrace-web">Frontend</a> · <a href="https://github.com/crazysandy1/organictrace-api">Backend API</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/crazysandy1/weighted-adaptive-kmeans">Hybrid Weighted Adaptive K-Means</a></h3>
-      <p>A machine-learning project focused on customer segmentation using weighted feature distances and adaptive centroid merging. The notebook explores customer clusters, visualizes segment characteristics, and compares the approach with standard K-Means.</p>
-      <p><strong>Tech:</strong> Python, Jupyter Notebook, NumPy, Pandas, scikit-learn, Matplotlib</p>
-      <p><a href="https://github.com/crazysandy1/weighted-adaptive-kmeans">Explore notebook</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/crazysandy1/cuda-kmeans-benchmark">CUDA K-means Benchmark</a></h3>
-      <p>K-means implemented in serial C and in CUDA, benchmarked across dataset sizes on a Tesla T4. The GPU version is about 14-18x faster than the serial CPU version from 100k to 500k points, and slower on tiny inputs where launch overhead dominates.</p>
-      <p><strong>Tech:</strong> CUDA, C, Python, Google Colab</p>
-      <p><a href="https://github.com/crazysandy1/cuda-kmeans-benchmark">Explore project</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏭 <a href="https://github.com/crazysandy1/injection-moulding-fusion-qc">FusionQC: Injection Moulding Defect Detection</a></h3>
-      <p>A multimodal deep-learning system that fuses thermal images, process-curve time series, machine data and warpage images with a cross-modal transformer to predict moulding defects. It adds domain-adversarial training, Grad-CAM explanations, a counterfactual setpoint recommender, and drift and sensor-fault monitoring. Built with teammates at MSRIT.</p>
-      <p><strong>Tech:</strong> PyTorch, timm, Transformers, TCN, DANN, scikit-learn</p>
-      <p><a href="https://github.com/crazysandy1/injection-moulding-fusion-qc">Explore repository</a> · MIT licensed, open to contributions</p>
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>20</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>13</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>756</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>9</strong><br /><sub>Followers</sub></td>
+</tr>
 </table>
 
-**More projects:** [Browse all my repositories →](https://github.com/crazysandy1?tab=repositories)
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=crazysandy1"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=crazysandy1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109551815%3Fu%3D9dadfe1b0144ac561303ead3bb165aa2374fa9d9%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=crazysandy1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109551815%3Fu%3D9dadfe1b0144ac561303ead3bb165aa2374fa9d9%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Sandeep Shivashettar GitHub proof metrics" />
+</picture></a>
+</p>
 
----
+<h2>Selected work</h2>
 
-## 📈 GitHub Stats
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=crazysandy1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109551815%3Fu%3D9dadfe1b0144ac561303ead3bb165aa2374fa9d9%26v%3D4&repos=crazysandy1%2Fplastic-injection-moulding-quality-detection%2Ccrazysandy1%2Fweighted-adaptive-kmeans%2Ccrazysandy1%2Fcuda-kmeans-benchmark&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=crazysandy1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109551815%3Fu%3D9dadfe1b0144ac561303ead3bb165aa2374fa9d9%26v%3D4&repos=crazysandy1%2Fplastic-injection-moulding-quality-detection%2Ccrazysandy1%2Fweighted-adaptive-kmeans%2Ccrazysandy1%2Fcuda-kmeans-benchmark&v=recruiter-projects-1&mode=dark" width="100%" alt="Sandeep Shivashettar selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/crazysandy1/plastic-injection-moulding-quality-detection">plastic-injection-moulding-quality-detection</a></h3>
+<p>Multi-modal (Thermal data, CV Images, DXP Time series signals, Tabular data) manufacturing defect detection Of inject modulings - as a part of 6th sem</p>
+<p><sub>Python · ⭐ 5 · 🍴 1</sub></p>
+<p><a href="https://github.com/crazysandy1/plastic-injection-moulding-quality-detection">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/crazysandy1/weighted-adaptive-kmeans">weighted-adaptive-kmeans</a></h3><p>Customer segmentation with a custom Hybrid Weighted Adaptive K-means (weighted distance + adaptive centroid merging) vs standard K-means.</p><p><sub>Jupyter Notebook · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/crazysandy1/cuda-kmeans-benchmark">cuda-kmeans-benchmark</a></h3><p>K-means in C and CUDA with benchmarks: up to ~18x speedup over serial CPU on a Tesla T4 (Colab notebook).</p><p><sub>Jupyter Notebook · ⭐ 1</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=crazysandy1&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crazysandy1&layout=compact&hide_border=true&theme=transparent" alt="Most-used languages in public repositories" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=crazysandy1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109551815%3Fu%3D9dadfe1b0144ac561303ead3bb165aa2374fa9d9%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=crazysandy1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109551815%3Fu%3D9dadfe1b0144ac561303ead3bb165aa2374fa9d9%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Sandeep Shivashettar technology stack" />
+</picture>
 </p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>29% of public code</sub></td>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>20% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>16% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>16% of public code</sub></td>
+<td width="20%" align="center"><strong>Dart</strong><br /><sub>12% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=crazysandy1&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=crazysandy1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109551815%3Fu%3D9dadfe1b0144ac561303ead3bb165aa2374fa9d9%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=crazysandy1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109551815%3Fu%3D9dadfe1b0144ac561303ead3bb165aa2374fa9d9%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Sandeep Shivashettar contribution activity" />
+</picture>
 </p>
 
-<sub>Statistics are provided by third-party services and may be temporarily unavailable. Language breakdowns reflect repository contents, not overall skill level.</sub>
+<hr />
 
----
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/crazysandy1">GitHub</a><br /><a href="https://buildersandyy.tech/">Website</a><br /><a href="https://linkedin.com/in/sandeepconnect">LinkedIn</a></td>
+</tr>
+</table>
 
-## 🌱 How I Approach Building
+<p align="center"><sub>Sandeep Shivashettar · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=crazysandy1">GitSkins</a></sub></p>
 
-- **Build to learn:** Turn concepts into working implementations.
-- **Understand the fundamentals:** Focus on why a solution works, not just how to copy it.
-- **Solve real problems:** Look for opportunities to make workflows simpler and software more useful.
-- **Keep improving:** Refine code, learn from failures, and iterate on feedback.
+## Experience
 
-I'm still learning, experimenting, and building. This profile is a snapshot of that journey — with more projects to come.
+<table>
+<tr><td width="34%" valign="top"><b>Benaka Electronics — Software Developer and Data Analyst Intern</b><br /><sub>Apr 2026 – Aug 2026</sub></td><td width="66%" valign="top"><ul><li>Cut steel-coil slitting-plan calculation time from 15 minutes to 2 minutes (about 87%) with a Python optimization workflow that turns customer orders into executable cutting plans.</li><li>Improved material utilization and reduced scrap while balancing order demand, inventory, and machine changeovers; modeled the cutting-stock problem with the Gilmore–Gomory formulation and Dantzig–Wolfe column generation</li></ul></td></tr><tr><td width="34%" valign="top"><b>CMTI — Software / Security Testing Intern</b><br /><sub>Aug 2025 – Dec 2025</sub></td><td width="66%" valign="top"><ul><li>Performed solo VAPT on 14 APIs for a Tata Power plant project (Burp Suite, OWASP ZAP); reported 10 findings, 4 Critical.</li></ul></td></tr><tr><td width="34%" valign="top"><b>Vrivia AI — AI/ML Intern</b><br /><sub>Dec 2024 – Mar 2025</sub></td><td width="66%" valign="top"><ul><li>Developed GutBot, an enterprise healthcare assistant for IOM Bio Works for patient queries and report analysis using RAG on AWS Bedrock.</li><li>Implemented ingestion, chunking, embeddings, retrieval, and prompt engineering; deployed a demo on Amazon EC2. GitHub</li></ul></td></tr><tr><td width="34%" valign="top"><b>EmberQuest — Web Development and Software Management</b><br /><sub>Jun 2024 – Apr 2025</sub></td><td width="66%" valign="top"><ul><li>Redesigned and validated the company website, improving structure and consistency across its digital presence.</li><li>Delivered a certificate management system (Next.js, MongoDB, NextAuth) automating PDF certificate generation and QR verification.</li></ul></td></tr>
+</table>
 
----
+<b>Education</b>
 
-## 🤝 Let's Connect
+- B.E., Artificial Intelligence &amp; Data Science — M. S. Ramaiah Institute of Technology (MSRIT) (Expected 2027)
 
-Have an interesting project, an engineering opportunity, or an idea worth exploring? Let's connect.
+<b>Projects</b>
 
-<p>
-  <a href="https://buildersandyy.tech/"><img src="https://img.shields.io/badge/Website-Buildersandyy.tech-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.buildersandyy.tech/resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20PDF-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download resume PDF" /></a>
-  <a href="https://www.linkedin.com/in/sandeepconnect"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
-
-📧 **Email:** [sandeepjs1561@gmail.com](mailto:sandeepjs1561@gmail.com)
-
----
-
-> *Build with curiosity. Think in systems. Turn ideas into reality.*
-
-**— Builder Sandy**
+- <b>Revkit – Open-Source Reverse-Engineering Platform</b> — Engineered binary analysis for PE, ELF, Mach-O, and firmware: disassembly across 10+ architectures, control-flow and call graphs, cross-references, and C-like decompilation for x86, x64, and AArch64. Shipped a CLI, Pytho
+- <b>FusionQC – Injection Molding Defect Detection</b> — Built a cross-modal Transformer + DANN fusing thermal images, process curves, machine data, and warpage images to predict 8 defect labels; group k-fold over 14+ setpoints (no leakage), focal loss, Grad-CAM, and a counter
+- <b>CUDA-Accelerated K-Means Clustering</b> — Implemented serial C and CUDA K-means (k-means++, atomic cluster sums), up to 18× speedup at 300K points on a Tesla T4 GPU.
